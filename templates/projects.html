@@ -1,8 +1,8 @@
-{% extends "index.html" %}<!---->
-{% block main %}<!---->
-{% include "partials/profile.html" %}<!---->
+{% extends "index.html" %}
+{% block main %}
+{% include "partials/profile.html" %}
 
-{% set_global data = load_data(path="projects.toml", format="toml") %}<!---->
+{% set_global data = load_data(path="projects.toml", format="toml") %}
 
 <h1 class="mb-16">Projects</h1>
 {% for project in data.project %}
@@ -28,5 +28,5 @@
     </div>
   </div>
 </div>
-{% endfor %}<!---->
+{% endfor %}
 {% endblock main %}

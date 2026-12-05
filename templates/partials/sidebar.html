@@ -1,17 +1,34 @@
-<aside class="mb-8 max-w-[16rem] ml-0">
-    <div class="w-full space-y-4">
-        <h2 class="my-0! pb-1 leading-none! font-medium">
-            Sort by:
-        </h2>
-        <nav class="not-prose flex">
-            <a href="{{ config.base_url }}/writing/tags"
-                class="block-bg relative mb-4 rounded-lg p-4">
-                Tags
-            </a>
-            <a href="{{ config.base_url }}/writing/archive"
-                class="block-bg relative mb-4 rounded-lg p-4 mx-1">
-                Archive
-            </a>
-        </nav>
-    </div>
-</aside>
+{% if page.toc %}
+{% set sidebar_enabled = page.extra.side_toc | default(value=config.extra.sidebar) %}
+{% if page.extra.sidebar | default(value=sidebar_enabled) %}
+<nav
+  aria-label="Table of contents"
+  data-activation-offset="{{ config.extra.sidebar_activation_offset | default(value=0) }}"
+  class="sidebar prose prose-neutral dark:prose-invert prose-a:block prose-a:truncate prose-a:font-normal prose-a:secondary-link"
+>
+  <script src="{{ get_url(path='js/sidebar.js') }}" defer></script>
+  <div class="sidebar-progress" aria-hidden="true">
+    <div class="sidebar-progress__bar"></div>
+  </div>
+  <div class="sidebar-markers" aria-hidden="true"></div>
+  <small>
+    <ul class="no-bullets">
+      {% for h1 in page.toc %}
+      <li>
+        <a href="#{{ h1.id | safe }}">{{ h1.title }}</a>
+        {% if h1.children %}
+        <ul class="no-bullets">
+          {% for h2 in h1.children %}
+          <li>
+            <a href="#{{ h2.id | safe }}">{{ h2.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </small>
+</nav>
+{% endif %}
+{% endif %}

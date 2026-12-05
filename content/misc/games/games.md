@@ -58,12 +58,14 @@ Since December 2024, I always write a review after completing a game. Before the
 - Deltarune (Chapters 1–5)
 - [Detroit: Become Human](https://steamcommunity.com/id/danleepicman/recommended/1222140)
 - Doki Doki Literature Club
+- [Donut County](https://steamcommunity.com/id/danleepicman/recommended/702670/)
 - DOOM (2016)
 - DOOM Eternal
 - Dying Light
 - Emily is Away
 - Evan's Remains
 - Fallout 3 (GOTY Edition)
+- [The Fancy Pants Adventures: Classic Pack](https://steamcommunity.com/id/danleepicman/recommended/1668460)
 - Far Cry 3
 - Far Cry 3: Blood Dragon
 - Far Cry 4
@@ -160,6 +162,7 @@ Since December 2024, I always write a review after completing a game. Before the
 - SUPERHOT
 - Thief (2014)
 - Titanfall 2
+- [To the Moon](https://steamcommunity.com/id/danleepicman/recommended/206440)
 - [Tomb Raider (2013)](https://steamcommunity.com/id/danleepicman/recommended/203160)
 - [The Uncertain Last Quiet Day](https://steamcommunity.com/id/danleepicman/recommended/406970)
 - [Undertale](https://steamcommunity.com/id/danleepicman/recommended/391540)

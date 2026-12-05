@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i styles/app.css -o static/main.css",
+    "dev": "pnpm build --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "@tailwindcss/typography": "^0.5.19",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "tailwindcss": "^4.1.14"
+  }
+}

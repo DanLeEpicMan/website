@@ -3,3 +3,4 @@ public/
 .vscode/
 test*.md
 *.ipynb
+node_modules/
