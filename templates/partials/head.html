@@ -15,19 +15,12 @@
   {% if page %}
   <!-- Author -->
   {% set page_title = page.title | default(value=config.title) %}
-  <!---->
   {% set description = page.description | default(value=page_title) %}
-  <!---->
   {% if page.authors | length > 0 %}
-  <!---->
   {% set author = page.authors | join(sep=", ") %}
-  <!---->
   {% else %}
-  <!---->
   {% set author = config.author | default(value=config.title) %}
-  <!---->
   {% endif %}
-  <!---->
   <meta name="description" content="{{ description }}" />
   <meta name="author" content="{{ author }}" />
   <!-- The Open Graph protocol -->
@@ -37,23 +30,16 @@
   <meta property="og:description" content="{{ description }}" />
   <meta property="og:url" content="{{ page.permalink }}" />
   {% if page.extra.cover.image %}
-  <!---->
   {% set image = page.extra.cover.image %}
-  <!---->
   {% elif config.extra.social_image %}
-  <!---->
   {% set image = config.extra.social_image %}
-  <!---->
   {% endif %}
-  <!---->
   {% if image %}
   <meta property="og:image" content="{{ get_url(path=image) }}" />
   {% endif %}
-  <!---->
   {% else %}
   <!-- Author -->
   {% set description = config.description | default(value="A personal blog") %}
-  <!---->
   <meta name="description" content="{{ description }}" />
   <meta name="author" content="{{ config.author | default(value=config.title) }}" />
   <!-- The Open Graph protocol -->
@@ -64,7 +50,6 @@
   {% if config.extra.social_image %}
   <meta property="og:image" content="{{ get_url(path=config.extra.social_image) }}" />
   {% endif %}
-  <!---->
   {% endif %}
 
   <!-- CSS & JS -->
@@ -88,12 +73,9 @@
   <!-- Social List -->
   {% if config.extra.profile.social and section.path == "/" and (paginator is undefined or
   paginator.current_index == 1) %}
-  <!---->
   {% for social in config.extra.profile.social %}
   <link rel="preload" as="image" href="{{ get_url(path="icons/" ~ social.name ~ ".svg") | default(value="https://cdn.jsdelivr.net/npm/simple-icons/icons/" ~ social.name ~ ".svg") }}" />  {% endfor %}
-  <!---->
   {% endif %}
-  <!---->
   {% endif %}
 
   <!-- Dark Icon -->
@@ -101,19 +83,13 @@
 
   <!-- Math -->
   {% if page.extra.math | default(value=config.extra.math) %}
-  <!---->
   {% include "partials/math.html" %}
-  <!---->
   {% endif %}
-  <!---->
 
   <!-- Mermaid -->
   {% if page.extra.mermaid | default(value=config.extra.mermaid) %}
-  <!---->
   {% include "partials/mermaid.html" %}
-  <!---->
   {% endif %}
-  <!---->
 
   <!-- Favicon -->
   <link rel="icon" href="{{ get_url(path=`favicon.ico`) }}" />
@@ -121,7 +97,6 @@
 
   <!-- Feeds -->
   {% if config.generate_feed %}
-  <!---->
   {% if "atom.xml" in config.feed_filenames %}
   <link
     rel="alternate"
@@ -137,7 +112,6 @@
     href="{{ get_url(path=`rss.xml`) }}"
   />
   {% endif %}
-  <!---->
   {% endif %}
 
   <!-- Canonical -->

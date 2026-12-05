@@ -2,7 +2,6 @@
 base_url = "https://dtnaylor.com"
 
 # Theme
-theme = "kita"
 
 # The site title and description; used in feeds by default.
 title = "Daniel Naylor"
@@ -48,7 +47,7 @@ external_links_target_blank = true
 # See below for list of allowed values.
 highlight_theme = "css"
 
-# The Kita theme style config.
+# Site appearance.
 [extra]
 # Enable KaTex math formula support globally.
 math = true
@@ -57,7 +56,9 @@ mermaid = false
 # Enable comment support globally.
 comment = false
 # Enable floating table of contents on the right side of the post page.
-side_toc = true
+sidebar = true
+# Highlight a heading when it reaches this many pixels below the site header.
+sidebar_activation_offset = 160
 # The URL of social image.
 social_image = ""
 
