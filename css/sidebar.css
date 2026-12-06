@@ -1,0 +1,131 @@
+/*
+  Sidebar table of contents
+  Credit: https://www.bram.us/2020/01/10/smooth-scrolling-sticky-scrollspy-navigation/
+*/
+
+/* Sidebar Navigation */
+
+/* Theme-aware variables for the TOC progress/markers */
+:root {
+  --sidebar-accent: #4b4b4a; /* light mode fill */
+  --sidebar-marker: #808080;
+  --sidebar-marker-current: #b2b2a8;
+}
+
+.dark {
+  --sidebar-accent: #d4d4d4; /* dark mode fill */
+  --sidebar-marker-current: #5c5d5f;
+}
+
+.sidebar {
+  display: none;
+}
+
+.sidebar li.active > a {
+  font-weight: 800;
+}
+
+.sidebar a {
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 180ms ease, transform 180ms ease;
+  pointer-events: none;
+}
+
+.sidebar:hover a,
+.sidebar:focus-within a {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+/* Keep the track in view while long heading lists scroll independently. */
+@media (min-width: 1024px) {
+  .sidebar {
+    --sidebar-bottom: 0.5rem;
+    display: block;
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: calc((100% - var(--container-3xl, 48rem)) / 2);
+    max-width: none;
+    box-sizing: border-box;
+    padding: var(--sidebar-top, 3.5rem) 0.5rem var(--sidebar-bottom) 2rem;
+  }
+
+  .sidebar > small {
+    display: block;
+    height: 100%;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+}
+
+.sidebar-progress {
+  position: absolute;
+  left: 8px;
+  right: auto;
+  top: var(--sidebar-top, 3.5rem);
+  bottom: var(--sidebar-bottom);
+  width: 6px;
+  display: flex;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.sidebar-progress::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.04);
+  border-radius: 999px;
+  z-index: 0;
+}
+
+.sidebar-progress__bar {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 0%;
+  background: var(--sidebar-accent, #000000); /* theme-aware accent */
+  border-radius: 999px;
+  transition: height 120ms linear;
+}
+
+/* Markers for headings positioned along the progress track */
+.sidebar-markers {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 2; /* ensure markers sit above the progress track */
+}
+
+.sidebar-marker {
+  position: absolute;
+  left: 7px; /* place marker roughly over the progress bar */
+  width: 8px;
+  height: 8px;
+  background: var(--sidebar-marker, #000000);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.12);
+  z-index: 3;
+}
+
+.sidebar-marker--current {
+  background: var(--sidebar-marker-current, #000000);
+  left: 6px;
+  width: 10px;
+  height: 10px;
+}
+
+@media (min-width: 1024px) {
+  body:has(.sidebar) main :is(h1, h2, h3, h4, h5, h6)[id] {
+    scroll-margin-top: var(--sidebar-top, 3.5rem);
+  }
+}
