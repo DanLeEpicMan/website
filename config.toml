@@ -30,6 +30,7 @@ feed_filenames = ["atom.xml"]
 #     ]
 #
 taxonomies = [{ name = "writing/tags", rss = true, paginate_by = 5}]
+# Zola 0.21 uses the taxonomy name in the URL. Preserve the slash in /writing/tags/.
 slugify.taxonomies = "off"
 
 # Configuration of the Markdown rendering
@@ -62,7 +63,13 @@ sidebar_activation_offset = 160
 # The URL of social image.
 social_image = ""
 
+[extra.taxonomy_labels]
+"writing/tags" = "Tags"
+
 [extra.style]
+# Game title and button background opacity, from 0 (transparent) to 1 (opaque).
+game_title_opacity = 0.7
+
 # The custom background color.
 bg_color = "#FFFFF0"
 

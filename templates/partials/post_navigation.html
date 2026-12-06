@@ -1,17 +1,24 @@
-{% if page.lower or page.higher %}
+{% set previous = page.higher | default(value=false) %}
+{% set next = page.lower | default(value=false) %}
+{% if page.ancestors is containing("writing/_index.md") %}
+  {# Writing progresses from newest to oldest. #}
+  {% set previous = page.lower | default(value=false) %}
+  {% set next = page.higher | default(value=false) %}
+{% endif %}
+{% if previous or next %}
 <nav class="block-bg mt-12 flex flex-wrap rounded-lg text-lg">
-  {% if page.higher %}
+  {% if previous %}
   <a
     class="block-hover-mask flex min-w-[50%] grow items-center rounded-l-md p-6 pr-3 font-semibold no-underline"
-    href="{{ page.higher.permalink }}"
-    ><span class="mr-1.5">←</span><span>{{ page.higher.title }}</span></a
+    href="{{ previous.permalink }}"
+    ><span class="mr-1.5">←</span><span>{{ previous.title }}</span></a
   >
   {% endif %}
-  {% if page.lower %}
+  {% if next %}
   <a
     class="block-hover-mask ml-auto flex min-w-[50%] grow items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline"
-    href="{{ page.lower.permalink }}"
-    ><span>{{ page.lower.title }}</span><span class="ml-1.5">→</span></a
+    href="{{ next.permalink }}"
+    ><span>{{ next.title }}</span><span class="ml-1.5">→</span></a
   >
   {% endif %}
 </nav>

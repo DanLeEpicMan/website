@@ -6,12 +6,12 @@ sort_by='weight'
 template='tutorials.html'
 +++
 
-Welcome to my tutorials! I write these partly to share what I know, but mostly to test my understanding. Feedback is always welcome :)
+Welcome to my tutorials! I primarily write these tutorials because I enjoy teaching. Simply put, I strongly value its social utility and its ability to test my understanding.
 
-I group tutorials into three broad categories.
+Broadly, I group tutorials into three categories.
 
 1. **Data Science** covers algorithms and practical applications.
 2. **Statistics** connects mathematical reasoning with applications.
 3. **Mathematics** focuses on more abstract theory.
 
-These categories overlap, so some tutorials could fit in more than one.
+Note that these divisions are arbitrary, so some tutorials may technically belong in several categories.

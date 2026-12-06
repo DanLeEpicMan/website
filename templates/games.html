@@ -1,0 +1,43 @@
+{% extends "index.html" %}
+{% block main %}
+{% set catalog = load_data(path="games.toml", format="toml") %}
+<article>
+  <h1>{{ page.title }}</h1>
+  {{ page.content | safe }}
+
+  <div class="game-grid not-prose" data-game-grid
+       style="--game-title-opacity: {{ config.extra.style.game_title_opacity | default(value=1.0) }}">
+    {% for game in catalog.game %}
+    <div class="game-card">
+      <div class="game-card__faces">
+        <button class="game-card__front block-bg" type="button" aria-expanded="false"
+                aria-label="Show links for {{ game.name }}"
+                aria-controls="game-links-{{ loop.index }}" data-game-toggle>
+          <span class="game-card__cover">
+            {% if game.cover %}
+            <img src="{{ game.cover }}" alt="" loading="lazy" decoding="async" width="460" height="215">
+            {% endif %}
+          </span>
+        </button>
+        <div class="game-card__back block-bg" id="game-links-{{ loop.index }}" inert>
+          <button class="game-card__return" type="button" data-game-toggle
+                  aria-label="Show cover for {{ game.name }}">
+            {% if game.cover %}
+            <img src="{{ game.cover }}" alt="" loading="lazy" decoding="async" width="460" height="215">
+            {% endif %}
+          </button>
+          <span class="game-card__title">{{ game.name }}</span>
+          <div class="game-card__links">
+            <a href="{{ game.page }}" target="_blank" rel="noopener">Store Page</a>
+            {% if game.review %}
+            <a href="{{ game.review }}" target="_blank" rel="noopener">Review</a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</article>
+<script src="{{ get_url(path='js/games.js') }}" defer></script>
+{% endblock main %}

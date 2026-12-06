@@ -1,25 +1,36 @@
 {% extends "index.html" %}
 
 {% block main %}
-<h1 class="mb-4">{{ section.title }}</h1>
-{{ section.content | safe }}
+<article>
+  <h1>{{ section.title }}</h1>
+  {{ section.content | safe }}
 
-{% for path in section.subsections %}
-  {% set category = get_section(path=path) %}
-  <section>
-    <h2>{{ category.title }}</h2>
-    <ul>
-      {% for tutorial in category.pages | reverse %}
-        <li>
-          <div class="my-2 flex items-center justify-between">
-            <a class="secondary-link" href="{{ tutorial.permalink }}">{{ tutorial.title }}</a>
+  <div class="catalog not-prose">
+    {% for path in section.subsections %}
+    {% set category = get_section(path=path) %}
+    <section class="catalog__group">
+      <h2>{{ category.title }}</h2>
+      <ul>
+        {% for tutorial in category.pages | reverse %}
+        <li class="catalog__row">
+          <div class="tutorial-catalog__heading">
+            <h3 class="catalog__title">
+              <a class="secondary-link" href="{{ tutorial.permalink }}">{{ tutorial.title }}</a>
+            </h3>
             {% if tutorial.date %}
-              <time datetime="{{ tutorial.date }}" class="font-mono text-sm opacity-60">{{ tutorial.date }}</time>
+            <time datetime="{{ tutorial.date }}">{{ tutorial.date | date(format="%b %-d, %Y") }}</time>
             {% endif %}
           </div>
+          {% if tutorial.description %}
+          <p>{{ tutorial.description }}</p>
+          {% endif %}
         </li>
-      {% endfor %}
-    </ul>
-  </section>
-{% endfor %}
+        {% else %}
+        <li class="catalog__row"><p>No tutorials yet.</p></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+</article>
 {% endblock main %}

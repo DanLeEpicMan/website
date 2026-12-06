@@ -1,11 +1,11 @@
 +++
-title = "Colophon"
-path = "colophon"
+title = "Acknowledgements"
+path = "acknowledgements"
 +++
 
-This website was built with [Zola](https://www.getzola.org/) and the [Kita](https://www.getzola.org/themes/kita/) theme. [The codebase can be found here](https://github.com/DanLeEpicMan/website)
+This website was built with the [Zola SSG](https://www.getzola.org/). Many stylistic choices and templates were borrowed from the [Kita theme](https://www.getzola.org/themes/kita/). The [codebase](https://github.com/DanLeEpicMan/website) is open source.
 
-Moreover, a few acknowledgements
+Moreover, a few specific acknowledgements
 
 - With his permission, I adapted some code from my friend [Tanay's website](https://github.com/TanayB11/me).
 - The "D" favicon is provided by Emoji One, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons.

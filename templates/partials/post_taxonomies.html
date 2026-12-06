@@ -6,7 +6,7 @@
   {% endfor %}
   {% for term_name in term_names | sort %}
   <div class="mb-2 flex flex-wrap">
-    <span class="block-bg mr-1.5 mb-1.5 rounded-lg px-5 py-1.5">{{ term_name | split(pat="/") | last | title }} </span>
+    <span class="block-bg mr-1.5 mb-1.5 rounded-lg px-5 py-1.5">{{ config.extra.taxonomy_labels[term_name] | default(value=term_name | title) }} </span>
     {% for term in page.taxonomies[term_name] %}
     <a
       class="block-bg block-hover mr-1.5 mb-1.5 rounded-lg px-5 py-1.5 no-underline"

@@ -1,0 +1,35 @@
+{% extends "index.html" %}
+{% block main %}
+{% set catalog = load_data(path="classes.toml", format="toml") %}
+<article>
+  <h1>{{ page.title }}</h1>
+  {{ page.content | safe }}
+
+  <div class="catalog not-prose">
+    {% for school in catalog.school %}
+    <section class="catalog__group">
+      <h2>{{ school.name }} <span>· {{ school.degree }}</span></h2>
+      {% for quarter in school.quarter %}
+      <section class="classes-catalog__quarter">
+        <h3>{{ quarter.term }} <span>· {{ quarter.academic_year }}</span></h3>
+        <ul>
+          {% for course in quarter.course %}
+          <li class="catalog__row">
+            <h4 class="catalog__title"><span>{{ course.code }}</span> {{ course.title }}</h4>
+            <p>{{ course.instructor }}</p>
+            {% if course.description %}
+            <details>
+              <summary>Topics</summary>
+              <p>{{ course.description }}</p>
+            </details>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+    </section>
+    {% endfor %}
+  </div>
+</article>
+{% endblock main %}
