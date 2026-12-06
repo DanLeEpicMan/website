@@ -10,6 +10,10 @@
           role="button"
           aria-label="Dark"
         ></div>
+        <button class="graphics-toggle" type="button" aria-label="Background graphics"
+                aria-pressed="true" title="Background graphics">
+          {{ load_data(path="static/icons/graphics.svg") | safe }}
+        </button>
       </div>
       {% if config.extra.menu %}
       <div

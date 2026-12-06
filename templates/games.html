@@ -5,8 +5,7 @@
   <h1>{{ page.title }}</h1>
   {{ page.content | safe }}
 
-  <div class="game-grid not-prose" data-game-grid
-       style="--game-title-opacity: {{ config.extra.style.game_title_opacity | default(value=1.0) }}">
+  <div class="game-grid not-prose" data-game-grid>
     {% for game in catalog.game %}
     <div class="game-card">
       <div class="game-card__faces">
@@ -39,5 +38,5 @@
     {% endfor %}
   </div>
 </article>
-<script src="{{ get_url(path='js/games.js') }}" defer></script>
+<script src="{{ get_url(path='js/games.js', cachebust=true) }}" defer></script>
 {% endblock main %}

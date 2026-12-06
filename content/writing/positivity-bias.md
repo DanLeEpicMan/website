@@ -3,10 +3,10 @@ title = "Positivity Bias"
 date = "2026-08-11" 
 description = "Do I think too highly of things?" 
 [taxonomies] 
-"writing/tags" = ["blog"] 
+"writing/tags" = ["thoughts"] 
 +++
 
-While I was creating my [completed games page](/misc/games), I noticed that *a lot* of my reviews were positive. Out of my 74 total{{ footnote() }} reviews on Steam, 63 (82%) are positive, while 11 (18%) are negative. Seeing this left me a little shocked and mildly disappointed. Do I think too highly of things?
+While I was creating my [completed games page](/misc/games), I noticed that *a lot* of my reviews were positive. Out of my 74 total{{ footnote() }} reviews on Steam, 63 (85%) are positive, while 11 (15%) are negative. Seeing this left me a little shocked and mildly disappointed. Do I think too highly of things?
 
 {% footnote_body() %}
 
@@ -18,7 +18,7 @@ As of writing, of course.
 
 Before I wrote reviews for every game I played (December 2024), the point when I started being more critical and analytic, I had written 43 reviews total. 39 (91%) positive and 4 (9%) negative. After reading through these earlier reviews, I believe this discrepancy partly comes from my overly forgiving standards.
 
-For instance, here's an excerpt from my recommended review for [Shadow of the Tomb Raider](https://steamcommunity.com/id/danleepicman/recommended/750920/)
+For instance, here's an excerpt from my recommended review for [Shadow of the Tomb Raider](https://steamcommunity.com/id/danleepicman/recommended/750920)
 
 > If I were to give this game a score, I'd say hard 6/10. If you're a fan of the Tomb Raider games, then I would suggest this to feel the experience of the complete trilogy. Obviously that's subjective, but your call. To someone who is new, I would advise skipping this and buying the 2013 and 2015 edition (Tomb Raider and Rise of the Tomb Raider, respectively). As I said before, the best way to describe the story is boring, but it's not awful. Gameplay is alright, it could utilize the skill tree a lot more.
 
@@ -50,13 +50,13 @@ The two barriers correlate strongly. After all, why would I purchase a game I ha
 
 # Limits of Steam
 
-A major critique with Steam's reviewer system is that it is overly restrictive. Opinions never fall into the "recommend" or "don't recommend" dichotomy. There is always nuance. After all, I certainly would not give a game like [Machinarium](https://steamcommunity.com/id/danleepicman/recommended/40700/) the same level of recommendation as [Hotline Miami](https://steamcommunity.com/id/danleepicman/recommended/219150/). The former is a fun experience to pass time, while the latter is my favorite game of all time. Alas, both games contribute equally to my positivity score under Steam's system.
+A major critique with Steam's reviewer system is that it is overly restrictive. Opinions never fall into the "recommend" or "don't recommend" dichotomy. There is always nuance. After all, I certainly would not give a game like [Machinarium](https://steamcommunity.com/id/danleepicman/recommended/40700) the same level of recommendation as [Hotline Miami](https://steamcommunity.com/id/danleepicman/recommended/219150). The former is a fun experience to pass time, while the latter is my favorite game of all time. Alas, both games contribute equally to my positivity score under Steam's system.
 
 Nevertheless, it is wrong to renounce Steam's system as fundamentally flawed. When evaluating a new title, there is only one question I want answered. Should I play this game? As the reviewer, I am answering a related question. Should people play this game? The answer, of course, depends on the person asking. It would be quite idiotic for me to recommend Celeste to a person who hates platformers, for instance.
 
 Yet it is impossible for me to address the nuances of the reader. I have no clue who they are or what interests they may harbor. So I must answer the question in aggregate. How I decide to average across those nuances is entirely my call. Anyone desiring details can simply read the review.
 
-As such, using the positive-negative score to assess my positivity bias brings qualms. Aside from being reductive, it ultimately has a different interpretation. Of all the games I reviewed, I recommend the average{{ footnote() }} person check out 82% of them, and ignore the remaining 18%. This isn't a direct assessment of my taste. Maybe I only play acclaimed games? Still, [seeing that my exposure to video games is very broad](/misc/games), I feel as if it is related.
+As such, using the positive-negative score to assess my positivity bias brings qualms. Aside from being reductive, it ultimately has a different interpretation. Of all the games I reviewed, I recommend the average{{ footnote() }} person check out 85% of them, and ignore the remaining 15%. This isn't a direct assessment of my taste. Maybe I only play acclaimed games? Still, [seeing that my exposure to video games is very broad](/misc/games), I feel as if it is related.
 
 {% footnote_body() %}
 

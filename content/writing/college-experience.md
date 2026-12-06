@@ -3,7 +3,7 @@ title = "My College Experience"
 date = "2026-01-02" 
 description = "Recounting my undergraduate experience." 
 [taxonomies] 
-"writing/tags" = ["blog"] 
+"writing/tags" = ["autobiographical"] 
 [extra]
 cover.image = "/images/college-experience/grad_photo.webp"
 cover.alt = "Graduation photo."

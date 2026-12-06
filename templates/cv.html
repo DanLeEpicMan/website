@@ -1,0 +1,56 @@
+{% extends "index.html" %}
+
+{% block page_background %}
+<canvas class="background-graphic" data-confidence-intervals role="img"
+        aria-label="Repeated samples of ten standard normal draws with 95% confidence intervals for the mean. A dotted line marks zero. Intervals that miss zero are dashed."></canvas>
+<script src="{{ get_url(path='js/confidence-intervals.js', cachebust=true) }}" defer></script>
+{% endblock page_background %}
+
+{% block main %}
+{% set cv = load_data(path="cv.toml", format="toml") %}
+<article>
+  <h1>{{ page.title }}</h1>
+  <a class="cv-download block-bg block-hover not-prose" href="{{ get_url(path='cv.pdf') }}">
+    {{ load_data(path="static/icons/document.svg") | safe }}
+    CV (PDF)
+  </a>
+  {{ page.content | safe }}
+  <p><strong>{{ cv.name }}</strong><br>
+    {% for contact in cv.contact %}
+    <a href="{{ contact.url }}">{{ contact.label }}</a>{% if not loop.last %} · {% endif %}
+    {% endfor %}
+  </p>
+
+  <div class="catalog not-prose">
+    {% for section in cv.section %}
+    <section class="catalog__group">
+      <h2>{{ section.title }}</h2>
+      <ul>
+        {% for entry in section.entry %}
+        <li class="catalog__row">
+          <div class="catalog__heading">
+            <h3 class="catalog__title">{{ entry.title }}</h3>
+            {% if entry.dates %}<span class="catalog__dates">{{ entry.dates }}</span>{% endif %}
+          </div>
+          {% if entry.organization or entry.location %}
+          <p>{{ entry.organization | default(value="") }}{% if entry.organization and entry.location %} · {% endif %}{{ entry.location | default(value="") }}</p>
+          {% endif %}
+          {% if entry.note %}<p>{{ entry.note }}</p>{% endif %}
+          {% if entry.details %}
+          <details>
+            <summary>Details</summary>
+            <ul class="cv-details">
+              {% for detail in entry.details %}
+              <li>{{ detail }}</li>
+              {% endfor %}
+            </ul>
+          </details>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+</article>
+{% endblock main %}

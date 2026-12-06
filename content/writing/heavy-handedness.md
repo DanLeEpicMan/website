@@ -3,7 +3,7 @@ title = "Heavy Handedness"
 date = "2026-11-22" 
 description = "A reflection of my own writing." 
 [taxonomies] 
-"writing/tags" = ["blog"] 
+"writing/tags" = ["thoughts"] 
 +++
 
 # Surveying the Past

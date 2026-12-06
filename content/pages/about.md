@@ -1,6 +1,7 @@
 +++
 title = "About Me"
 path = "about"
+template = "about.html"
 +++
 
 Hello! As you may have guessed, my name is Daniel T. Naylor. I am currently a PhD student in [Statistics at UC Irvine](https://www.stat.uci.edu/). My interests include survival analysis, data science, and statistical methodology in general.

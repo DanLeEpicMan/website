@@ -3,6 +3,36 @@
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const key = "background-graphics";
+      try {
+        root.classList.toggle("graphics-off", localStorage.getItem(key) === "off");
+      } catch {
+        // The default remains available when storage is blocked.
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const toggle = document.querySelector(".graphics-toggle");
+        function setGraphics(enabled) {
+          root.classList.toggle("graphics-off", !enabled);
+          toggle.setAttribute("aria-pressed", String(enabled));
+        }
+
+        setGraphics(!root.classList.contains("graphics-off"));
+        toggle.addEventListener("click", () => {
+          const enabled = root.classList.contains("graphics-off");
+          setGraphics(enabled);
+          try {
+            localStorage.setItem(key, enabled ? "on" : "off");
+          } catch {
+            // The toggle still applies to this page.
+          }
+        });
+      });
+    })();
+  </script>
 
   <!-- Title -->
   <title>
@@ -58,6 +88,7 @@
     :root {
       --bg: {{ config.extra.style.bg_color | default(value="#f4f4f5") }};
       --bg-dark: {{ config.extra.style.bg_dark_color | default(value="#18181b") }};
+      --textbox-opacity: {{ config.extra.style.textbox_opacity | default(value=1.0) }};
       --header: {{ config.extra.style.header_color | default(value="#e4e4e7") }};
       --header-dark: {{ config.extra.style.header_dark_color | default(value="#27272a") }};
     }

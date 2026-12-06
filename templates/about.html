@@ -1,0 +1,7 @@
+{% extends "page.html" %}
+
+{% block page_background %}
+<canvas class="background-graphic" data-die-roll-plots role="img"
+        aria-label="Fair die rolls and their running average compared with 3.5. Larger dots mark rolls closer to 3.5 than the preceding roll."></canvas>
+<script src="{{ get_url(path='js/die-roll-plots.js', cachebust=true) }}" defer></script>
+{% endblock page_background %}

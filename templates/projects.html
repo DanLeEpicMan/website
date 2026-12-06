@@ -1,4 +1,16 @@
 {% extends "index.html" %}
+
+{% block page_background %}
+{% set path_count = config.extra.style.brownian_path_count | default(value=10) %}
+{% if path_count > 0 %}
+<canvas class="background-graphic" data-brownian-paths="{{ path_count }}"
+        data-min-speed="{{ config.extra.style.brownian_min_speed | default(value=0.22) }}"
+        data-max-speed="{{ config.extra.style.brownian_max_speed | default(value=0.55) }}"
+        aria-hidden="true"></canvas>
+<script src="{{ get_url(path='js/brownian-motion.js', cachebust=true) }}" defer></script>
+{% endif %}
+{% endblock page_background %}
+
 {% block main %}
 {% include "partials/profile.html" %}
 
@@ -6,7 +18,7 @@
 
 <h1 class="mb-16">Projects</h1>
 {% for project in data.project %}
-<div class="not-prose block-bg my-4 flex w-full flex-col rounded-lg px-5 py-1.5">
+<div class="not-prose project-card my-4 flex w-full flex-col rounded-lg px-5 py-1.5">
   <h3 class="my-2 text-xl font-bold text-black dark:text-white">{{ project.name }}</h3>
   <p>{{ project.desc }}</p>
   <div class="my-2 flex flex-wrap items-center justify-between">

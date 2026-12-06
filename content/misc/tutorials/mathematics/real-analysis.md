@@ -536,7 +536,7 @@ To introduce closed sets, we must first define limit points.
 Let $M$ be a subset of $\mathbb{R}$. A point $x \in \mathbb{R}$ is a **limit point** of $M$ if for every $\varepsilon > 0$, the neighborhood $N_\varepsilon (x)$ contains at least one point of $M$, excluding $x$ itself. More formally,
 
 $$
-    \textrm{For every } \varepsilon > 0, \quad (N_\varepsilon (x) \setminus \\{ x \\} ) \cap M \neq \varnothing
+    \textrm{For every } \varepsilon > 0, \quad (N_\varepsilon (x) - \\{ x \\} ) \cap M \neq \varnothing
 $$
 
 {% end %}

@@ -3,7 +3,7 @@ title = "One Down, Four To Go"
 date = "2026-08-04" 
 description = "My first year as a graduate student." 
 [taxonomies] 
-"writing/tags" = ["blog"] 
+"writing/tags" = ["autobiographical"] 
 [extra]
 cover.image = "/images/one-down/beginnings.webp"
 cover.alt = "An anteater in front of a Galton board."

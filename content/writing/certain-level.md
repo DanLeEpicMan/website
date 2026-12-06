@@ -3,7 +3,7 @@ title = "A Certain Level of Arrogance"
 date = "2025-10-04" 
 description = "Comments on a common trait I encounter." 
 [taxonomies] 
-"writing/tags" = ["blog"] 
+"writing/tags" = ["thoughts"] 
 +++
 
 {% admonition(type='warning', title="Author's Note (Nov. 2026)") %}

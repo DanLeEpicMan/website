@@ -3,7 +3,7 @@ title = "Intelligence as an Upper Bound"
 date = "2026-11-10" 
 description = "Characterizing intelligence not as a trait, but as a limit." 
 [taxonomies] 
-"writing/tags" = ["blog"] 
+"writing/tags" = ["thoughts"] 
 +++
 
 # A Tale of Foolish Brilliance
