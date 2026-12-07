@@ -1,9 +1,10 @@
 +++
+aliases = ["writing/positivity-bias"]
 title = "Positivity Bias" 
 date = "2026-08-11" 
 description = "Do I think too highly of things?" 
 [taxonomies] 
-"writing/tags" = ["thoughts"] 
+"blog/tags" = ["thoughts"]
 +++
 
 While I was creating my [completed games page](/misc/games), I noticed that *a lot* of my reviews were positive. Out of my 74 total{{ footnote() }} reviews on Steam, 63 (85%) are positive, while 11 (15%) are negative. Seeing this left me a little shocked and mildly disappointed. Do I think too highly of things?

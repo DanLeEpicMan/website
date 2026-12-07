@@ -29,8 +29,8 @@ feed_filenames = ["atom.xml"]
 #       {name = "authors"}, # Basic definition: no feed or pagination
 #     ]
 #
-taxonomies = [{ name = "writing/tags", rss = true, paginate_by = 5}]
-# Zola 0.21 uses the taxonomy name in the URL. Preserve the slash in /writing/tags/.
+taxonomies = [{ name = "blog/tags", rss = true, paginate_by = 5}]
+# Zola 0.21 uses the taxonomy name in the URL. Preserve the slash in /blog/tags/.
 slugify.taxonomies = "off"
 
 # Configuration of the Markdown rendering
@@ -64,24 +64,32 @@ sidebar_activation_offset = 160
 social_image = ""
 
 [extra.taxonomy_labels]
-"writing/tags" = "Tags"
+"blog/tags" = "Tags"
 
 [extra.style]
+# Shared palette for Brownian paths and random walks, in cycling order.
+path_colors = ["#3b82b6", "#ad665f", "#4b967d", "#8c72b2", "#9d802e", "#5a6a9a", "#a06848", "#6a8a5a", "#6a7a8a","#9a8a5a"]
+
 # Number of Brownian motion paths on the home page. Set to 0 to hide the graphic.
 brownian_path_count = 10
 # Drawing speeds in viewport widths per second. Use positive values.
 brownian_min_speed = 0.11
 brownian_max_speed = 0.44
 
-# Number of steps on the Writing page and milliseconds between steps.
+# Number of steps on Blog pages and milliseconds between steps.
 # Set the step count to 0 to hide the walk.
 random_walk_steps = 500
 random_walk_step_interval_ms = 42
 # Variance of each independent Gaussian step coordinate.
-random_walk_variance = 9.0
+random_walk_variance = 4.0
 
 # Number of balls released on the Misc page. Set to 0 to hide the board.
 galton_ball_count = 300
+
+# Number of Monte Carlo points on the Tutorials page. Set to 0 to hide the simulation.
+monte_carlo_pi_samples = 1000
+# Milliseconds between Monte Carlo points.
+monte_carlo_pi_sample_interval_ms = 20
 
 # Textbox background opacity across the site, from 0 (transparent) to 1 (opaque).
 textbox_opacity = 0.5
@@ -147,12 +155,16 @@ url = "$BASE_URL/atom.xml"
 
 # The top menu.
 [[extra.menu]]
-name = "Curriculum Vitae"
+name = "CV"
 url = "$BASE_URL/cv"
 
 [[extra.menu]]
-name = "Writing"
-url = "$BASE_URL/writing"
+name = "Blog"
+url = "$BASE_URL/blog"
+
+[[extra.menu]]
+name = "Tutorials"
+url = "$BASE_URL/tutorials"
 
 [[extra.menu]]
 name = "Misc."

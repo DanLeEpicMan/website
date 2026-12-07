@@ -1,16 +1,17 @@
 +++
+aliases = ["writing/certain-level"]
 title = "A Certain Level of Arrogance" 
 date = "2025-10-04" 
 description = "Comments on a common trait I encounter." 
 [taxonomies] 
-"writing/tags" = ["thoughts"] 
+"blog/tags" = ["thoughts"]
 +++
 
 {% admonition(type='warning', title="Author's Note (Nov. 2026)") %}
 
 As it was originally written, this blog came off pretty heavy-handed and unfairly certain. I went ahead and modified language I deemed harsh. At any rate, I did my best to maintain the original spirit of the blog while removing forcefulness.
 
-One exception is the now-removed section "Difficulty Imbalance". I strongly disagree with it, and felt that it was very hypocritical. If you are interested in a brief exposition with more details, [refer to a newer blog of mine](/writing/heavy-handedness). The newer section "Difficulty of Skills" took its place and makes a more concise argument.
+One exception is the now-removed section "Difficulty Imbalance". I strongly disagree with it, and felt that it was very hypocritical. If you are interested in a brief exposition with more details, [refer to a newer blog of mine](/blog/heavy-handedness). The newer section "Difficulty of Skills" took its place and makes a more concise argument.
 
 {% end %}
 

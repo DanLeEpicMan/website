@@ -1,0 +1,13 @@
+{% if paginator is defined or group_posts %}
+<nav class="not-prose mt-16 {% if group_posts %}blog-pagination{% else %}flex{% endif %}" aria-label="{% if group_posts %}Blog navigation{% else %}Pagination{% endif %}">
+  {% if paginator is defined and paginator.previous %}
+  <a class="blog-nav-button{% if group_posts %} blog-pagination__previous{% endif %}" href="{{ paginator.previous }}">← Prev Page</a>
+  {% endif %}
+  {% if group_posts %}
+  {% include "partials/group_by.html" %}
+  {% endif %}
+  {% if paginator is defined and paginator.next %}
+  <a class="blog-nav-button {% if group_posts %}blog-pagination__next{% else %}ml-auto{% endif %}" href="{{ paginator.next }}">Next Page →</a>
+  {% endif %}
+</nav>
+{% endif %}

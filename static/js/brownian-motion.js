@@ -4,7 +4,7 @@ const context = canvas.getContext('2d');
 if (context) {
   const steps = 240;
   const stepDeviation = 0.23 / Math.sqrt(steps);
-  const colors = ['#3b82b6', '#ad665f', '#4b967d', '#8c72b2', '#9d802e'];
+  const colors = JSON.parse(document.documentElement.dataset.pathColors);
   const paths = [];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const lowerSpeed = positiveSpeed(canvas.dataset.minSpeed, 0.22);

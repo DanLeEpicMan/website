@@ -1,11 +1,12 @@
 +++
+aliases = ["writing/one-down"]
 title = "One Down, Four To Go" 
 date = "2026-08-04" 
 description = "My first year as a graduate student." 
 [taxonomies] 
-"writing/tags" = ["autobiographical"] 
+"blog/tags" = ["autobiographical"]
 [extra]
-cover.image = "/images/one-down/beginnings.webp"
+cover.image = "/images/blog/one-down/beginnings.webp"
 cover.alt = "An anteater in front of a Galton board."
 +++
 
@@ -44,7 +45,7 @@ Despite these frustrations, I was quite happy overall. Even if seldom occurring,
 Elsewhere, bonding with my new cohort was extremely fun. We all got along super well. Plenty of late-night fast food runs and bar visits. I was also living in the same apartment with my friend of nine years, Nick, which did wonders for my social transition to Irvine.
 
 <figure>
-    <img src="/images/one-down/balatro.webp" style="width: 50%">
+    <img src="/images/blog/one-down/balatro.webp" style="width: 50%">
     <figcaption>It was very fun to regularly play Balatro with my friend, and roommate, Nick :)</figcaption>
 </figure>
 
@@ -78,7 +79,7 @@ Aside from this incident, all my other experiences felt much more substantial co
 211, however, was simultaneously the crown jewel of the quarter, and also the stressful killer. I'm very happy to have experienced it, and I wish to never experience it ever again. Generalized Linear Models (GLMs) were the focus of the course, although GLMs weren't what made it valuable. Rather, the value came from the approach towards statistics, and mathematical modeling more broadly, that underpinned everything we did. It served as the most eloquent introduction into scientific thinking from a mathematical perspective.
 
 <figure>
-    <img src="/images/one-down/well-dressed.webp">
+    <img src="/images/blog/one-down/well-dressed.webp">
     <figcaption>The professor's lectures felt like sermons, so to surprise him, we all dressed up, as if going to church.</figcaption>
 </figure>
 
@@ -135,7 +136,7 @@ And in the original DA's place came one of the most difficult DA's this departme
 That one week of working on the DA was one of the most miserable weeks of my life. The briefing explicitly said that the appropriate approach may require us to go beyond the knowledge of our courses. In other words, we were expected to teach ourselves the necessary methodology in order to answer the DA.
 
 <figure>
-    <img src="/images/one-down/qualifying-results.webp">
+    <img src="/images/blog/one-down/qualifying-results.webp">
     <figcaption>I'm proud of surviving, at least :)</figcaption>
 </figure>
 

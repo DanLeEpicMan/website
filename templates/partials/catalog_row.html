@@ -1,0 +1,30 @@
+{% macro row(entry, heading_level, blog=false) %}
+<li class="catalog__row{% if blog %} catalog__row--blog{% endif %}">
+  <div class="catalog__heading">
+    <h{{ heading_level }} class="catalog__title">
+      <a class="secondary-link" href="{{ entry.permalink }}">{{ entry.title | trim }}</a>
+      {%- if blog and entry.taxonomies["blog/tags"] -%}
+      <small class="catalog__tags">&thinsp;·&thinsp;{% for tag in entry.taxonomies["blog/tags"] -%}
+        <a class="secondary-link" href="{{ get_taxonomy_url(kind='blog/tags', name=tag) }}">{{ tag }}</a>{% if not loop.last %}, {% endif %}
+        {%- endfor %}
+      </small>
+      {% endif %}
+    </h{{ heading_level }}>
+    {% if entry.date %}
+    <time datetime="{{ entry.date }}">{{ entry.date | date(format="%b %-d, %Y") }}</time>
+    {% endif %}
+  </div>
+  {% if blog %}
+  <div class="catalog__description">
+    {% if entry.description %}<p>{{ entry.description }}</p>{% endif %}
+    <small class="catalog__reading-time">{{ entry.reading_time }} min read</small>
+  </div>
+  {% elif entry.description %}
+  <p>{{ entry.description }}</p>
+  {% endif %}
+  {% if blog and entry.extra.cover.image %}
+  <img class="catalog__thumbnail" src="{{ get_url(path=entry.extra.cover.image) }}"
+       alt="{{ entry.extra.cover.alt | default(value='') }}" loading="lazy" decoding="async">
+  {% endif %}
+</li>
+{% endmacro row %}

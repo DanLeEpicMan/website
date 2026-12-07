@@ -1,9 +1,10 @@
 +++
+aliases = ["writing/adjusted-score-notes"]
 title = "Adjusted Judge Score Notes" 
 date = "2025-09-15" 
 description = "Notes and details on my project 'Adjusted Judge Score'" 
 [taxonomies] 
-"writing/tags" = ["project"] 
+"blog/tags" = ["project"]
 +++
 
 # Introduction of the Problem

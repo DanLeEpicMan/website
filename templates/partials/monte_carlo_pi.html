@@ -1,0 +1,7 @@
+{% set sample_count = config.extra.style.monte_carlo_pi_samples | default(value=600) %}
+{% if sample_count > 0 %}
+<canvas class="background-graphic" data-monte-carlo-pi data-sample-count="{{ sample_count }}" role="img"
+        data-sample-interval="{{ config.extra.style.monte_carlo_pi_sample_interval_ms | default(value=17) }}"
+        aria-label="Monte Carlo estimate of pi from points sampled uniformly in a square. Blue points fall inside the circle and red points fall outside. A dot shows the current estimate on a number line centered at pi."></canvas>
+<script src="{{ get_url(path='js/monte-carlo-pi.js', cachebust=true) }}" defer></script>
+{% endif %}

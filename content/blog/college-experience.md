@@ -1,11 +1,12 @@
 +++
+aliases = ["writing/college-experience"]
 title = "My College Experience" 
 date = "2026-01-02" 
 description = "Recounting my undergraduate experience." 
 [taxonomies] 
-"writing/tags" = ["autobiographical"] 
+"blog/tags" = ["autobiographical"]
 [extra]
-cover.image = "/images/college-experience/grad_photo.webp"
+cover.image = "/images/blog/college-experience/grad_photo.webp"
 cover.alt = "Graduation photo."
 +++
 
@@ -53,7 +54,7 @@ Ultimately, I listened to them and attended UCSB. It wouldn't be until much late
 With my acceptance, I bid Valencia High School my last farewell, excited to continue my journey in a new place.
 
 <figure>
-    <img src="/images/college-experience/high_school_tree.webp" class="h-16 w-auto">
+    <img src="/images/blog/college-experience/high_school_tree.webp" class="h-16 w-auto">
     <figcaption>The tree my friends sat at for lunch during most of our time, except COVID.</figcaption>
 </figure>
 
@@ -72,7 +73,7 @@ By far the most adventurous time of my college experience. But I wouldn't say it
 I arrived onto campus for the first time at around midday, where my parents and I unpacked my belongings and tidied my dorm at Santa Rosa Hall. We spent a few hours together in Santa Barbara eating dinner, until I was finally dropped off at my dorm.
 
 <figure>
-    <img src="/images/college-experience/freshman_room.webp">
+    <img src="/images/blog/college-experience/freshman_room.webp">
     <figcaption>The state of my dorm on an average day in freshman year.</figcaption>
 </figure>
 
@@ -85,7 +86,7 @@ For the most part, my unnamed roommate kept to himself most the time. He was nev
 Aside from my roommate situation, the dorms were okay. The central location was a major bonus, as well as the proximity of all my friends. Being able to run into people and make plans on a whim is an unforgettable experience.
 
 <figure>
-    <img src="/images/college-experience/santa_rosa_sky.webp">
+    <img src="/images/blog/college-experience/santa_rosa_sky.webp">
     <figcaption>The location was gorgeous too!</figcaption>
 </figure>
 
@@ -101,12 +102,12 @@ Both were disgusting. I vowed to get out of the dorms as soon as I could, since 
 My first goal was to make friends, as all my friends from high school went to different universities. So I signed up for a lot of clubs: Math Club, Pacific Math Alliance, Data Science UCSB, Video Game Development Club, Gaucho Gaming, you name it. If there was ever an event open to all, there was a solid chance I was present.
 
 <figure>
-    <img src="/images/college-experience/freshman_jenga.webp" style="width: 50%" >
+    <img src="/images/blog/college-experience/freshman_jenga.webp" style="width: 50%" >
     <figcaption>The state of a very intense Jenga match. Easily one of the most memorable nights that year.</figcaption>
 </figure>
 
 <figure>
-    <img src="/images/college-experience/denzel.webp">
+    <img src="/images/blog/college-experience/denzel.webp">
     <figcaption>I volunteered for a concert and got to shake Denzel Curry's hand :)</figcaption>
 </figure>
 
@@ -138,7 +139,7 @@ His response was along the lines of
 > Well, try again. I was in a similar position as you, having transferred in my freshman year. What worked for me is I took a few CCS courses, and they liked me enough to let me in. You should do the same. Reach out to the other advisor{{ footnote() }} Karel. Maybe you can take some of his courses.
 
 <figure>
-    <img src="/images/college-experience/freshman_ambition.webp">
+    <img src="/images/blog/college-experience/freshman_ambition.webp">
     <figcaption>While that night was cloudy, it had a certain clarity to it.</figcaption>
 </figure>
 
@@ -189,7 +190,7 @@ The project was essentially the upgrading, development, and maintenance of a Dis
 To be completely honest, I was surprised that I was chosen for the role. Perhaps I perfectly matched the background of a non-CS major trying to pivot into CS. Nevertheless, that summer I devoted about 4–6 hours a week working on it, while also working as a tutor on the side.
 
 <figure>
-    <img src="/images/college-experience/discord_menu.webp">
+    <img src="/images/blog/college-experience/discord_menu.webp">
     <figcaption>One of the features was to incorporate the menus of each dining hall into the bot.</figcaption>
 </figure>
 
@@ -216,7 +217,7 @@ I hadn't managed to find an apartment for my sophomore year, so I was still in t
 However, my roommates this time around were amazing. We all got along very well and enjoyed each other's company. The quality of the room was certainly much better, and I deeply appreciate them for it. While we didn't hang out very often, we still interact with each other to this day.
 
 <figure>
-    <img src="/images/college-experience/sophomore_roommates.webp" style="width: 75%">
+    <img src="/images/blog/college-experience/sophomore_roommates.webp" style="width: 75%">
     <figcaption>Everyday, I wrote a joke on our front door.</figcaption>
 </figure>
 
@@ -240,12 +241,12 @@ One friend, Kavi, helped me greatly during my period of depression. I don't quit
 What especially helped my recovery, however, was forming a new friend group with my future roommates. Oddly enough, I befriended two cliques of them separately, both at the Tabletop Gaming Club. Eventually, they realized that they all knew who I was, and invited me to the broader friend group.
 
 <figure>
-    <img src="/images/college-experience/mahjong.webp">
+    <img src="/images/blog/college-experience/mahjong.webp">
     <figcaption>They taught me how to play Riichi Mahjong. I'm not good at it, but it's very fun.</figcaption>
 </figure>
 
 <figure>
-    <img src="/images/college-experience/digbar_sophomore.webp">
+    <img src="/images/blog/college-experience/digbar_sophomore.webp">
     <figcaption>Hanging out in Little Tokyo, Los Angeles, with my newfound friends.</figcaption>
 </figure>
 
@@ -256,7 +257,7 @@ And finally, now being an official CCS major, I began hanging out with my peers.
 Digesting my summer Discord project, as well as subsequent interactions with computer science in general, led me to conclude that I would be miserable as a CS major. My DRP project with Pariya was especially insightful as I realized that technology was not locked behind computer science, and in fact was far more interesting under a lens of mathematics.
 
 <figure>
-    <img src="/images/college-experience/drp_poster.webp" style="width: 75%;">
+    <img src="/images/blog/college-experience/drp_poster.webp" style="width: 75%;">
     <figcaption>Pariya and I presenting our DRP poster.</figcaption>
 </figure>
 
@@ -314,7 +315,7 @@ Upon junior year's beginning, I was rather nervous. My background in data scienc
 To make matters worse, almost as soon as the quarter started, our technical leader Mehir resigned from the club to pursue other interests. This left Tanay, Mitali, and I in an awkward situation, as we are now carrying out a plan without a clear leader, and with one less contributor.
 
 <figure>
-    <img src="/images/college-experience/ds_meeting.webp">
+    <img src="/images/blog/college-experience/ds_meeting.webp">
     <figcaption>A general officer meeting at Data Science UCSB.</figcaption>
 </figure>
 
@@ -337,7 +338,7 @@ Outside my roommates, I bonded incredibly well with the board members of Data Sc
 And lastly, I made great friends at tabletop gaming club, beyond my roommates. We hung out fairly often, typically around twice a week.
 
 <figure>
-    <img src="/images/college-experience/junior_friends.webp">
+    <img src="/images/blog/college-experience/junior_friends.webp">
     <figcaption>Playing <i>Muffin Time</i> with my friends at tabletop.</figcaption>
 </figure>
 
@@ -378,7 +379,7 @@ Why? Four reasons
 Expanding our ideas in Data Science UCSB was challenging. We agreed that, while the previous year's systems were a step in the right direction, it was far from perfect. Our primary point of contention was the role of workshops, as we felt it resembled lectures too much while resembling projects too little. We made it a point to reassess them.
 
 <figure>
-    <img src="/images/college-experience/tech_dev.webp">
+    <img src="/images/blog/college-experience/tech_dev.webp">
     <figcaption>The Directors of Technical Development at one of our last events.</figcaption>
 </figure>
 
@@ -393,14 +394,14 @@ Retrospectively, while my generic application was solid, my effort at tailoring 
 After my fall quarter ended, things calmed down substantially. And for those last six months of undergrad, I felt great solace. All my stressors and worries had passed, and now I was just focusing on the things that interested me, academically and socially, until I graduated. Of course, I was worried about my future, and if I would even get into grad school. But I was happy knowing that all that's left is to make the most out of college.
 
 <figure>
-    <img src="/images/college-experience/admission_party.webp">
+    <img src="/images/blog/college-experience/admission_party.webp">
     <figcaption>Despite my worries, I ended up getting into my top choice. Yibo (left of me from camera's POV) and I celebrated our acceptance with our friends at KBBQ. Now, there was nothing left to worry about.</figcaption>
 </figure>
 
 My social life was at an all-time high, as my roommates and I moved to a newer (and more spacious) apartment. The living room was especially nice, as it made hanging out very easy. Every Wednesday night I invited my friends to play games together. Why Wednesday? It was the only time that worked for us.
 
 <figure>
-    <img src="/images/college-experience/apartment_muffin_time.webp" style="width: 75%;">
+    <img src="/images/blog/college-experience/apartment_muffin_time.webp" style="width: 75%;">
     <figcaption>Playing with my friends in the apartment. We played all sorts of things, primarily <i>Super Smash Bros. Ultimate</i>, though this time we decided on <i>Muffin Time</i> (again).</figcaption>
 </figure>
 
@@ -417,7 +418,7 @@ Karel, my CCS math advisor, reached out to me in the beginning of winter quarter
 But alas, six months is not a very long time, and it ended just as quickly as it started. On June 8th, 2025, I finally graduated{{ footnote() }} from UCSB, with a major in mathematics and a minor in statistical sciences.
 
 <figure>
-    <img src="/images/college-experience/graduation.webp">
+    <img src="/images/blog/college-experience/graduation.webp">
     <figcaption>Graduating alongside my peers in CCS, featuring one of the math advisors and one of our already-graduated friends. All of us were going to graduate school immediately after graduating.</figcaption>
 </figure>
 
@@ -426,7 +427,7 @@ Frustratingly, we graduated on the weekend in between Week 10 and finals week, s
 My last time on campus{{ footnote() }} was Friday, June 13th, 2025. One of my courses didn't have a final exam, instead a final homework assignment the professor requested to be turned in on paper. I entered his office, chatted with him briefly, and bid him farewell and a good summer. This was my last moment as an undergrad, and I felt bittersweet. I decided to reward myself by going to the nearby snack shop, The Arbor.
 
 <figure>
-    <img src="/images/college-experience/gum.webp" style="width: 50%">
+    <img src="/images/blog/college-experience/gum.webp" style="width: 50%">
     <figcaption>I was left with a pleasant surprise upon sitting down.</figcaption>
 </figure>
 

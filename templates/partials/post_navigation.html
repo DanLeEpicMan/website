@@ -1,7 +1,7 @@
 {% set previous = page.higher | default(value=false) %}
 {% set next = page.lower | default(value=false) %}
-{% if page.ancestors is containing("writing/_index.md") %}
-  {# Writing progresses from newest to oldest. #}
+{% if page.ancestors is containing("blog/_index.md") %}
+  {# Blog posts progress from newest to oldest. #}
   {% set previous = page.lower | default(value=false) %}
   {% set next = page.higher | default(value=false) %}
 {% endif %}

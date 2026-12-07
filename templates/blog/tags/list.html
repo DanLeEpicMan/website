@@ -1,0 +1,21 @@
+{% extends "index.html" %}
+{% import "partials/catalog_row.html" as catalog %}
+
+{% block main %}
+<h1>{{ config.extra.taxonomy_labels[taxonomy.name] | default(value="Tags") }}</h1>
+<div class="catalog not-prose">
+  {% for term in terms %}
+  <section class="catalog__group">
+    <h2><a class="primary-link" href="{{ term.permalink }}">#{{ term.name }}</a> <sup class="opacity-60">{{ term.page_count }}</sup></h2>
+    <ul>
+      {% for post in term.pages | slice(end=5) %}
+        {{ catalog::row(entry=post, heading_level=3, blog=true) }}
+      {% endfor %}
+    </ul>
+    {% if term.pages | length > 5 %}
+    <a class="secondary-link" href="{{ term.permalink }}">All #{{ term.name }} posts</a>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock main %}

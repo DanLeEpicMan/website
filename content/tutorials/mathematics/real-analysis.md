@@ -3,6 +3,7 @@ title = "Real Analysis"
 description = "An introduction into real analysis." 
 date = '2025-12-19'
 weight = 1
+aliases = ["misc/tutorials/mathematics/real-analysis"]
 +++
 
 # Introduction 

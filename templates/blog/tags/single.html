@@ -1,0 +1,16 @@
+{% extends "index.html" %}
+{% import "partials/catalog_row.html" as catalog %}
+
+{% block main %}
+<h1>#{{ term.name }}</h1>
+{% set posts = term.pages %}
+{% if paginator is defined %}
+  {% set posts = paginator.pages %}
+{% endif %}
+<ul class="catalog not-prose">
+  {% for post in posts %}
+    {{ catalog::row(entry=post, heading_level=2, blog=true) }}
+  {% endfor %}
+</ul>
+{% include "partials/pagination.html" %}
+{% endblock main %}

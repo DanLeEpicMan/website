@@ -1,9 +1,21 @@
 {% import "macros.html" as macros %}
+{% set path_colors = config.extra.style.path_colors | default(value=[]) %}
+{% if path_colors | length == 0 %}
+  {% set path_colors = ["#3b82b6", "#ad665f", "#4b967d", "#8c72b2", "#9d802e"] %}
+{% endif %}
 <!doctype html>
-<html class="not-ready lg:text-base" lang="{{ lang }}">
+<html class="not-ready lg:text-base" lang="{{ lang }}" data-path-colors="{{ path_colors | json_encode() }}">
   {% include "partials/head.html" %}
   <body class="text-black duration-200 ease-out dark:text-white">
-    {% block page_background %}{% endblock page_background %}
+    {% block page_background %}
+      {% if current_path is defined and current_path is starting_with("/blog/") %}
+        {% include "partials/random_walk.html" %}
+      {% elif current_path is defined and current_path is starting_with("/tutorials/") %}
+        {% include "partials/monte_carlo_pi.html" %}
+      {% elif current_path is defined and current_path is starting_with("/misc/") %}
+        {% include "partials/galton_board.html" %}
+      {% endif %}
+    {% endblock page_background %}
 
     {% include "partials/header.html" %}
 

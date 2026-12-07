@@ -7,7 +7,7 @@ if (context) {
   const stepInterval = Number.isFinite(configuredInterval) && configuredInterval > 0 ? configuredInterval : 42;
   const variance = Number(canvas.dataset.variance);
   const deviation = Number.isFinite(variance) && variance >= 0 ? Math.sqrt(variance) : 1;
-  const colors = ['#3b82b6', '#ad665f', '#4b967d', '#8c72b2', '#9d802e'];
+  const colors = JSON.parse(document.documentElement.dataset.pathColors);
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const walks = [createWalk()];
   let framePending = false;
@@ -15,7 +15,7 @@ if (context) {
   let height;
   let plotScale;
 
-  function createWalk(origin = null, color = null) {
+  function createWalk(origin = null, color = colors[0]) {
     const points = [{ x: 0, y: 0 }];
     let minX = 0;
     let maxX = 0;
@@ -49,11 +49,11 @@ if (context) {
       const { x, y } = points[step];
       context.lineTo(horizontalOffset + x * plotScale, verticalOffset + y * plotScale);
     }
-    context.strokeStyle = color ?? '#648da6';
+    context.strokeStyle = color;
     context.lineWidth = 1.15;
     context.stroke();
 
-    context.fillStyle = color ?? '#3b91b8';
+    context.fillStyle = color;
     context.beginPath();
     for (let step = 0; step <= visibleSteps; step++) {
       const { x, y } = points[step];

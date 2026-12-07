@@ -1,8 +1,9 @@
 +++
 title = "Introduction to Linear Regression" 
-description = "An overview of linear regression from a data science angle." 
+description = "An overview of linear regression from a practical angle." 
 date = '2025-11-27'
 weight = 1
+aliases = ["tutorials/data-science/linear-regression", "misc/tutorials/data-science/linear-regression"]
 +++
 
 ```python

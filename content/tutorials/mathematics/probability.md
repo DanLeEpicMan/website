@@ -3,6 +3,7 @@ title = "Probability Theory"
 description = "The fundamentals of probability." 
 date = '2026-09-18'
 weight = 2
+aliases = ["misc/tutorials/mathematics/probability"]
 +++
 
 # Introduction
@@ -23,7 +24,7 @@ Even then, there are many applications of probability that have nothing to do wi
 
 Familiarity with set theory and discrete mathematics is necessary. Notation such as $x \in A$, $f: A \to B$, and $f^{-1} (E)$ should read fluently to you. Otherwise, you will have a very difficult time understanding this tutorial.
 
-**I intend to approach probability theory from a measure-theoretic framework**. In my opinion, measure theory is the most natural definition of probability. That said, I recognize such a treatment is difficult for the typical reader, especially those without a background in mathematics, let alone measure theory. As such, I will do my best to reduce difficult details. Nevertheless, familiarity with [real analysis](/misc/tutorials/mathematics/real-analysis) may be helpful, though certainly not necessary.
+**I intend to approach probability theory from a measure-theoretic framework**. In my opinion, measure theory is the most natural definition of probability. That said, I recognize such a treatment is difficult for the typical reader, especially those without a background in mathematics, let alone measure theory. As such, I will do my best to reduce difficult details. Nevertheless, familiarity with [real analysis](/tutorials/mathematics/real-analysis) may be helpful, though certainly not necessary.
 
 # What Is Probability?
 

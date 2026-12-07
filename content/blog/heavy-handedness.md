@@ -1,14 +1,15 @@
 +++
+aliases = ["writing/heavy-handedness"]
 title = "Heavy Handedness" 
 date = "2026-11-22" 
 description = "A reflection of my own writing." 
 [taxonomies] 
-"writing/tags" = ["thoughts"] 
+"blog/tags" = ["thoughts"]
 +++
 
 # Surveying the Past
 
-A few days ago, I reread one of my older pieces, [A Certain Level of Arrogance](/writing/certain-level/). My aim with the piece was to criticize two mindsets I encountered in tech-adjacent fields. First, those who carry undue confidence into areas where they lack exposure. Second, those who prioritize embellishment over skill acquisition.
+A few days ago, I reread one of my older pieces, [A Certain Level of Arrogance](/blog/certain-level/). My aim with the piece was to criticize two mindsets I encountered in tech-adjacent fields. First, those who carry undue confidence into areas where they lack exposure. Second, those who prioritize embellishment over skill acquisition.
 
 I still believe in the overall message, and I think the blog communicates it decently. However, I dislike the presentation. For one, my discussion in the now-deleted section "Difficulty Imbalance" was pretty hypocritical. To illustrate
 
@@ -24,7 +25,7 @@ These are pretty sweeping generalizations to make with little supporting evidenc
 
 Seeing such heavy-handedness left a sour taste in my mouth. Is it isolated to this one blog, or do I write like that in general?
 
-Lo and behold, consider another passage from [One Down, Four To Go](/writing/one-down/), published only three months ago.
+Lo and behold, consider another passage from [One Down, Four To Go](/blog/one-down/), published only three months ago.
 
 > Having previously completed the UCSB equivalent of STATS 205, PSTAT 215A, I petitioned for a waiver. Everyone in the statistics department approved my waiver, notably the professor of 205 and the vice chair of the department. They agreed that I demonstrated knowledge of the material, and that I would gain nothing from the course. Unfortunately, the unqualified bureaucrats outside the department disagreed... Talk about utter incompetency.
 
@@ -58,7 +59,7 @@ Ultimately, I went through and either edited particularly strong language, or ad
 
 # My Own Character
 
-The underlying subject of this blog isn't poor writing choices. Rather, it's a character flaw of mine. I tend to let frustration, sometimes pride, hasten my conclusions. Ironically, I criticized Ronald Fisher for doing the same in [my most recent blog](/writing/intelligence-upper-bound/).
+The underlying subject of this blog isn't poor writing choices. Rather, it's a character flaw of mine. I tend to let frustration, sometimes pride, hasten my conclusions. Ironically, I criticized Ronald Fisher for doing the same in [my most recent blog](/blog/intelligence-upper-bound/).
 
 There is no shame in admitting this. Everyone has flaws, even the mightiest moral figures. Holding myself to perfection is unrealistic. Rewriting my past is performative. Instead, I feel the most appropriate course of action is to simply correct as needed.
 

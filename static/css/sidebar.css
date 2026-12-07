@@ -55,6 +55,7 @@
   .sidebar > small {
     display: block;
     height: 100%;
+    font-size: 1rem;
     overflow: auto;
     scrollbar-width: none;
   }

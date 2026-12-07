@@ -1,0 +1,6 @@
+{% set ball_count = config.extra.style.galton_ball_count | default(value=280) %}
+{% if ball_count > 0 %}
+<canvas class="background-graphic" data-galton-board data-ball-count="{{ ball_count }}"
+        aria-hidden="true"></canvas>
+<script src="{{ get_url(path='js/galton-board.js', cachebust=true) }}" defer></script>
+{% endif %}
