@@ -4,7 +4,7 @@
 {% block main %}
 <article>
   <h1>{{ section.title }}</h1>
-  {{ section.content | safe }}
+  {{ macros::markdown_content(html=section.content) }}
 
   <div class="catalog not-prose">
     {% for path in section.subsections %}

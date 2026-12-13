@@ -1,9 +1,10 @@
-{% if page.toc %}
+{% if page.toc and not (page.ancestors is containing("misc/recipes/_index.md")) %}
 {% set sidebar_enabled = page.extra.side_toc | default(value=config.extra.sidebar) %}
 {% if page.extra.sidebar | default(value=sidebar_enabled) %}
 <nav
   aria-label="Table of contents"
   data-activation-offset="{{ config.extra.sidebar_activation_offset | default(value=0) }}"
+  style="--sidebar-font-size: {{ config.extra.sidebar_font_size | default(value='1rem') }}"
   class="sidebar prose prose-neutral dark:prose-invert prose-a:block prose-a:truncate prose-a:font-normal prose-a:secondary-link"
 >
   <script src="{{ get_url(path='js/sidebar.js') }}" defer></script>

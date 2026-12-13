@@ -28,8 +28,6 @@ body {
 }
 
 article {
-  @apply text-lg;
-
   /* Auto direction for text */
   *,
   ::before,

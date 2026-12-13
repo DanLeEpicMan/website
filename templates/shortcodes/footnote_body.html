@@ -6,7 +6,7 @@
     class='opacity-60 footnote_body'
 >
     <small>
-        <a href="#footnote-{{ nth }}" style="text-decoration: none"><b>{{ nth }}</b></a>: {{ rendered_body | safe }}
+        <a style="text-decoration: none" href="#footnote-{{ nth }}"><b>{{ nth }}</b></a>: {{ rendered_body | safe }}
         <a class="footnote-backlink" href="#footnote-{{ nth }}">
             <span class="inline-svg-icon" aria-hidden="true">
                 {{ load_data(path="static/icons/left-arrow.svg") | safe }}

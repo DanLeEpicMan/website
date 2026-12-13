@@ -1,4 +1,4 @@
-{% macro row(entry, heading_level, blog=false) %}
+{% macro row(entry, heading_level, blog=false, thumbnail=false) %}
 <li class="catalog__row{% if blog %} catalog__row--blog{% endif %}">
   <div class="catalog__heading">
     <h{{ heading_level }} class="catalog__title">
@@ -22,7 +22,7 @@
   {% elif entry.description %}
   <p>{{ entry.description }}</p>
   {% endif %}
-  {% if blog and entry.extra.cover.image %}
+  {% if (blog or thumbnail) and entry.extra.cover.image %}
   <img class="catalog__thumbnail" src="{{ get_url(path=entry.extra.cover.image) }}"
        alt="{{ entry.extra.cover.alt | default(value='') }}" loading="lazy" decoding="async">
   {% endif %}

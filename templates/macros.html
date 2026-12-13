@@ -10,3 +10,8 @@
     style="vertical-align: middle;"
 />
 {% endmacro get_social_icon %}
+
+{% macro markdown_content(html) -%}
+  {# Zola emits external Markdown links with rel and target before href. #}
+  {{ html | replace(from='<a href="', to='<a target="_blank" rel="noopener" href="') | safe }}
+{%- endmacro markdown_content %}

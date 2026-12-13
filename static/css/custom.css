@@ -481,12 +481,77 @@ body:has(> .background-graphic) {
   font-weight: 400;
 }
 
-.blog-layout {
-  --blog-post-width: 48rem;
+.page-prose {
+  max-width: var(--container-3xl, 48rem);
+  margin-inline: auto;
 }
 
-.blog-posts {
-  max-width: var(--blog-post-width);
+.recipe-content {
+  --recipe-checkbox-fill: #525252;
+  --recipe-checkbox-checked: #1d4ed8;
+  --recipe-checkbox-mark: #fff;
+}
+
+.dark .recipe-content {
+  --recipe-checkbox-fill: #d4d4d4;
+  --recipe-checkbox-checked: #93c5fd;
+  --recipe-checkbox-mark: #172554;
+}
+
+.recipe-content ul:has(> li > input[type="checkbox"], > li > p > input[type="checkbox"]) {
+  padding-inline-start: 0;
+}
+
+.recipe-content li:has(> input[type="checkbox"], > p > input[type="checkbox"]) {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+.recipe-content input[type="checkbox"]:enabled {
+  appearance: none;
+  display: inline-block;
+  position: relative;
+  inline-size: 1em;
+  block-size: 1em;
+  vertical-align: -0.12em;
+  border-radius: 0.2em;
+  background: var(--recipe-checkbox-fill);
+  cursor: pointer;
+  margin-inline-end: 0.35em;
+}
+
+.recipe-content input[type="checkbox"]:enabled:checked {
+  background: var(--recipe-checkbox-checked);
+}
+
+.recipe-content input[type="checkbox"]:enabled:checked::before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 50%;
+  inline-size: 0.3em;
+  block-size: 0.55em;
+  border: solid var(--recipe-checkbox-mark);
+  border-width: 0 0.125em 0.125em 0;
+  transform: translate(-50%, -60%) rotate(45deg);
+}
+
+.recipe-content input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--recipe-checkbox-checked);
+  outline-offset: 2px;
+}
+
+@media (forced-colors: active) {
+  .recipe-content input[type="checkbox"]:enabled {
+    appearance: auto;
+  }
+
+  .recipe-content input[type="checkbox"]:enabled:checked::before {
+    content: none;
+  }
+}
+
+.recipe-content input[type="checkbox"]:checked + .recipe-checklist-text {
+  text-decoration: line-through;
 }
 
 .blog-pagination {
@@ -503,7 +568,7 @@ body:has(> .background-graphic) {
 
 .blog-pagination__next {
   position: absolute;
-  inset-inline-end: max(0px, calc(100% - var(--blog-post-width)));
+  inset-inline-end: 0;
   inset-block-end: 0;
 }
 

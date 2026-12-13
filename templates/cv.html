@@ -14,7 +14,7 @@
     {{ load_data(path="static/icons/document.svg") | safe }}
     CV (PDF)
   </a>
-  {{ page.content | safe }}
+  {{ macros::markdown_content(html=page.content) }}
   <p><strong>{{ cv.name }}</strong><br>
     {% for contact in cv.contact %}
     <a href="{{ contact.url }}">{{ contact.label }}</a>{% if not loop.last %} · {% endif %}

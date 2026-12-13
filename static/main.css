@@ -1458,8 +1458,6 @@ body {
   transition-property: none !important;
 }
 article {
-  font-size: var(--text-lg);
-  line-height: var(--tw-leading, var(--text-lg--line-height));
   *, ::before, ::after {
     unicode-bidi: plaintext;
   }

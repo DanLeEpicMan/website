@@ -58,6 +58,8 @@ mermaid = false
 comment = false
 # Enable floating table of contents on the right side of the post page.
 sidebar = true
+# Font size for sidebar table of contents entries (include a CSS unit).
+sidebar_font_size = "0.9rem"
 # Highlight a heading when it reaches this many pixels below the site header.
 sidebar_activation_offset = 160
 # The URL of social image.
@@ -74,7 +76,7 @@ path_colors = ["#3b82b6", "#ad665f", "#4b967d", "#8c72b2", "#9d802e", "#5a6a9a",
 brownian_path_count = 10
 # Drawing speeds in viewport widths per second. Use positive values.
 brownian_min_speed = 0.11
-brownian_max_speed = 0.44
+
 
 # Number of steps on Blog pages and milliseconds between steps.
 # Set the step count to 0 to hide the walk.
@@ -101,7 +103,7 @@ bg_color = "#E0DDDD"
 bg_dark_color = "#1F2022"
 
 # Enable header blur.
-header_blur = true
+header_blur = false
 
 # The custom header color, only available when `header_blur` is false.
 # header_color = ""

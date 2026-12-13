@@ -23,7 +23,11 @@
   {% include "partials/toc.html" %}
 
   <!-- Content -->
-  <section>{{ page.content | safe }}</section>
+  {% set recipe = page.ancestors is containing("misc/recipes/_index.md") %}
+  <section{% if recipe %} class="recipe-content"{% endif %}>{{ macros::markdown_content(html=page.content) }}</section>
+  {% if recipe and page.content is containing('type="checkbox"') %}
+  <script src="{{ get_url(path='js/recipe-checklist.js', cachebust=true) }}" defer></script>
+  {% endif %}
 
   <hr />
 

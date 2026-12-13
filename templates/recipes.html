@@ -1,0 +1,25 @@
+{% extends "index.html" %}
+{% import "partials/catalog_row.html" as catalog %}
+
+{% block main %}
+<article>
+  <h1>{{ section.title }}</h1>
+  {{ macros::markdown_content(html=section.content) }}
+
+  <div class="catalog not-prose">
+    {% for path in section.subsections %}
+    {% set category = get_section(path=path) %}
+    <section class="catalog__group">
+      <h2>{{ category.title }}</h2>
+      <ul>
+        {% for recipe in category.pages %}
+          {{ catalog::row(entry=recipe, heading_level=3, thumbnail=true) }}
+        {% else %}
+        <li class="catalog__row"><p>No recipes yet.</p></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+</article>
+{% endblock main %}

@@ -28,7 +28,7 @@
     {% if page.description %}
     <p>{{ page.description }}</p>
     {% elif page.summary %}
-    {{ page.summary | safe }}
+    {{ macros::markdown_content(html=page.summary) }}
     {% endif %}
   </div>
 
