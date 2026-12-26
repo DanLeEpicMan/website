@@ -1,5 +1,4 @@
 +++
-aliases = ["writing/heavy-handedness"]
 title = "Heavy Handedness" 
 date = "2026-11-22" 
 description = "A reflection of my own writing." 

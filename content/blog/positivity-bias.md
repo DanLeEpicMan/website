@@ -1,5 +1,4 @@
 +++
-aliases = ["writing/positivity-bias"]
 title = "Positivity Bias" 
 date = "2026-08-11" 
 description = "Do I think too highly of things?" 

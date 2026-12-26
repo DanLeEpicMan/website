@@ -1,5 +1,4 @@
 +++
-aliases = ["writing/changing-time"]
 title = "How My Troop Has Changed" 
 date = "2025-09-17" 
 description = "Reflecting on my Boy Scout troop after a long period of absence." 

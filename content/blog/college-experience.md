@@ -1,5 +1,4 @@
 +++
-aliases = ["writing/college-experience"]
 title = "My College Experience" 
 date = "2026-01-02" 
 description = "Recounting my undergraduate experience." 

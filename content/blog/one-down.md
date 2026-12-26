@@ -1,5 +1,4 @@
 +++
-aliases = ["writing/one-down"]
 title = "One Down, Four To Go" 
 date = "2026-08-04" 
 description = "My first year as a graduate student." 
