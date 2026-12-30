@@ -1,0 +1,400 @@
+[[school]]
+name = "UC Irvine"
+degree = "Graduate"
+
+[[school.quarter]]
+term = "Fall 2026"
+academic_year = "Second Year"
+
+[[school.quarter.course]]
+code = "MATH 295A"
+title = "Partial Differential Equations"
+instructor = "Dr. Connor Mooney"
+description = "Theory and techniques for linear partial differential equations."
+
+[[school.quarter]]
+term = "Spring 2026"
+academic_year = "First Year"
+
+[[school.quarter.course]]
+code = "EECS 242"
+title = "Information Theory"
+instructor = "Dr. Syed Jafar"
+description = "Entropy, mutual information, asymptotic equipartition property, entropy rates of a stochastic process, data compression, channel capacity, differential entropy, the Gaussian channel."
+
+[[school.quarter.course]]
+code = "STATS 200C"
+title = "Probability and Statistical Theory III"
+instructor = "Dr. Zhaoxia Yu"
+description = "Interval estimation, hypothesis testing, decision theory, basic linear model theory."
+
+[[school.quarter.course]]
+code = "STATS 212"
+title = "Statistical Methods III: Methods for Correlated Data"
+instructor = "Dr. Tianchen Qian"
+description = "Repeated measures ANOVA, linear mixed models, non-linear mixed effects models, and generalized estimating equations."
+
+[[school.quarter]]
+term = "Winter 2026"
+academic_year = "First Year"
+
+[[school.quarter.course]]
+code = "STATS 200B"
+title = "Probability and Statistical Theory II"
+instructor = "Dr. Bin Nan"
+description = "Sufficient statistics, point estimates, maximum likelihood, minimum variance estimators, confidence intervals, hypothesis testing."
+
+[[school.quarter.course]]
+code = "STATS 205"
+title = "Bayesian Data Analysis"
+instructor = "Dr. Veronica Berrocal"
+description = "Likelihood principle, prior and posterior distributions, Markov Chain Monte Carlo."
+
+[[school.quarter.course]]
+code = "STATS 211"
+title = "Statistical Methods II: Generalized Linear Models"
+instructor = "Dr. Daniel Gillen"
+description = "Theory and application of generalized linear models."
+
+[[school.quarter.course]]
+code = "STATS 295"
+title = "Spatial Statistics"
+instructor = "Dr. Veronica Berrocal"
+description = "Spatial and correlated data, semi-variogram estimation, Gaussian Processes, Bayesian methods."
+
+[[school.quarter]]
+term = "Fall 2025"
+academic_year = "First Year"
+
+[[school.quarter.course]]
+code = "STATS 200A"
+title = "Probability and Statistical Theory I"
+instructor = "Dr. Wenzhuo Zhou"
+description = "Basics of probability theory."
+
+[[school.quarter.course]]
+code = "STATS 210"
+title = "Statistical Methods I: Linear Models"
+instructor = "Dr. Zhaoxia Yu"
+description = "Linear regression, inference, diagnostics."
+
+[[school.quarter.course]]
+code = "STATS 295"
+title = "Clinical Trials"
+instructor = "Dr. Hengrui Cai"
+description = "Randomized controlled trials, observational studies, adaptive and pragmatic trial design, causal inference."
+
+[[school]]
+name = "UC Santa Barbara"
+degree = "Undergraduate"
+
+[[school.quarter]]
+term = "Spring 2025"
+academic_year = "Senior"
+
+[[school.quarter.course]]
+code = "CMPTGCS 20"
+title = "Introduction to Python"
+instructor = "Dr. Richert Wang"
+
+[[school.quarter.course]]
+code = "HIST 164C"
+title = "Civil War and Reconstruction"
+instructor = "Dr. John Majewski"
+
+[[school.quarter.course]]
+code = "PSTAT 213C"
+title = "Probability Theory"
+instructor = "Dr. Ruimeng Hu"
+description = "Martingales, martingale convergence, stopping times, optional sampling, optional stopping theorem."
+
+[[school.quarter.course]]
+code = "PSTAT 223C"
+title = "Computational Finance"
+instructor = "Dr. Mike Ludkovski"
+description = "Monte Carlo, Partial Differential Equation simulation, American options."
+
+[[school.quarter]]
+term = "Winter 2025"
+academic_year = "Senior"
+
+[[school.quarter.course]]
+code = "MATHCS 120NT"
+title = "Seminar in Number Theory"
+instructor = "Dr. Yitang Zhang"
+
+[[school.quarter.course]]
+code = "PHYS 7A"
+title = "Basic Physics"
+instructor = "Dr. Georgios Koutroulakis"
+
+[[school.quarter.course]]
+code = "PSTAT 213B"
+title = "Probability Theory"
+instructor = "Dr. Ruimeng Hu"
+description = "Convergence of random variables, laws of large numbers, central limit theorem, large deviations."
+
+[[school.quarter.course]]
+code = "PSTAT 223B"
+title = "Financial Modeling"
+instructor = "Dr. Jean-Pierre Fouque"
+description = "Stochastic models in finance, hedging of derivatives in equity, fixed income, and credit markets, portfolio allocation."
+
+[[school.quarter]]
+term = "Fall 2024"
+academic_year = "Senior"
+
+[[school.quarter.course]]
+code = "MATHCS 128"
+title = "Transition to Higher Mathematics"
+instructor = "Dr. Karel Casteels"
+
+[[school.quarter.course]]
+code = "MATH 240A"
+title = "Differential Geometry"
+instructor = "Dr. Matthias Wink"
+description = "Smooth manifolds, Lie groups, smooth functions, vector fields."
+
+[[school.quarter.course]]
+code = "PSTAT 213A"
+title = "Stochastic Processes"
+instructor = "Dr. Tomoyuki Ichiba"
+description = "Discrete and continuous time Markov chains, random walks, branching processes, birth-death processes, Poisson processes, point processes."
+
+[[school.quarter.course]]
+code = "PSTAT 223A"
+title = "Stochastic Calculus"
+instructor = "Dr. Jean-Pierre Fouque"
+description = "Brownian motion, stochastic calculus and stochastic differential equations, diffusion processes, related partial differential equations and Feynman-Kac formula."
+
+[[school.quarter]]
+term = "Spring 2024"
+academic_year = "Junior"
+
+[[school.quarter.course]]
+code = "CH ST 1C"
+title = "Chicano Studies"
+instructor = "Dr. Dolores Inés Casillas"
+
+[[school.quarter.course]]
+code = "MATH 111C"
+title = "Galois Theory"
+instructor = "Dr. Zheng Liu"
+description = "Fields, field extensions, Galois groups."
+
+[[school.quarter.course]]
+code = "MATH 137A"
+title = "Graph Theory"
+instructor = "Dr. Karel Casteels"
+description = "Paths, circuits, trees, coloring, planarity."
+
+[[school.quarter.course]]
+code = "PSTAT 262MC"
+title = "Seminar in Monte Carlo"
+instructor = "Dr. Alexander Shkolnik"
+
+[[school.quarter]]
+term = "Winter 2024"
+academic_year = "Junior"
+
+[[school.quarter.course]]
+code = "MATH 111B"
+title = "Ring Theory"
+instructor = "Dr. Zheng Liu"
+description = "Rings, ideals, factorizations."
+
+[[school.quarter.course]]
+code = "MATH 132A"
+title = "Optimization"
+instructor = "Dr. Karel Casteels"
+description = "Constrained and unconstrained optimization, linear search methods, gradient methods, Newton and Quasi-Newton methods."
+
+[[school.quarter.course]]
+code = "MATH 260HH"
+title = "Seminar in Mathematical Machine Learning"
+instructor = "Dr. Paul Atzberger"
+
+[[school.quarter.course]]
+code = "PSTAT 215A"
+title = "Bayesian Inference"
+instructor = "Dr. Alexander Franks"
+description = "Likelihood principle, prior and posterior distributions, Markov Chain Monte Carlo."
+
+[[school.quarter]]
+term = "Fall 2023"
+academic_year = "Junior"
+
+[[school.quarter.course]]
+code = "MATH 111A"
+title = "Group Theory"
+instructor = "Dr. Darren Long"
+description = "Finite groups, homomorphisms, normal subgroups, quotients, direct products, and group actions."
+
+[[school.quarter.course]]
+code = "MATH 201A"
+title = "Measure Theory"
+instructor = "Dr. Katy Craig"
+description = "σ-algebras, measures, Lebesgue integration."
+
+[[school.quarter.course]]
+code = "MATH 206A"
+title = "Matrix Analysis and Computation"
+instructor = "Dr. Shivkumar Chandrasekaran"
+description = "Matrix computations, SVD, pseudoinverse, characterization of eigenvalues, perturbation theory."
+
+[[school.quarter.course]]
+code = "PSTAT 207A"
+title = "Statistical Theory"
+instructor = "Dr. Andrew Carter"
+description = "Order statistics, estimation theory, likelihood, sufficiency, efficiency, maximum likelihood."
+
+[[school.quarter]]
+term = "Spring 2023"
+academic_year = "Sophomore"
+
+[[school.quarter.course]]
+code = "MATHCS 108B"
+title = "Linear Algebra"
+instructor = "Dr. Karel Casteels"
+description = "Inner product spaces, projections, least-squares approximations, canonical form."
+
+[[school.quarter.course]]
+code = "MATH 118C"
+title = "Real Analysis"
+instructor = "Dr. Darren Long"
+description = "Multivariate calculus, differential topology."
+
+[[school.quarter.course]]
+code = "MATHCS 120FO"
+title = "Linear Optimization"
+instructor = "Dr. Maria Isabel Bueno Cachadina"
+description = "Linear inequalities, convex sets, simplex method."
+
+[[school.quarter.course]]
+code = "MATHCS 122B"
+title = "Complex Analysis"
+instructor = "Dr. Gustavo Ponce"
+description = "Rouche's theorem, analytic continuation, conformal mapping, infinite products, harmonic functions."
+
+[[school.quarter]]
+term = "Winter 2023"
+academic_year = "Sophomore"
+
+[[school.quarter.course]]
+code = "MATHCS 108A"
+title = "Linear Algebra"
+instructor = "Dr. Karel Casteels"
+description = "Vector spaces and subspaces, span and linear independence, linear maps, eigenvalues and eigenvectors."
+
+[[school.quarter.course]]
+code = "MATH 118B"
+title = "Real Analysis"
+instructor = "Dr. Gustavo Ponce"
+description = "Continuity, differentiability, Riemann integrals."
+
+[[school.quarter.course]]
+code = "MATHCS 122A"
+title = "Complex Analysis"
+instructor = "Dr. Gustavo Ponce"
+description = "Complex differentiation, analytic functions, Cauchy-Riemann equations, classification of singular points, residues."
+
+[[school.quarter.course]]
+code = "RG ST 4"
+title = "Intro to Buddhism"
+instructor = "Dr. Gregory Hillis"
+
+[[school.quarter]]
+term = "Fall 2022"
+academic_year = "Sophomore"
+
+[[school.quarter.course]]
+code = "MATH 104A"
+title = "Numerical Analysis"
+instructor = "Dr. Xu Yang"
+description = "Numerical methods, Newton method, composite integration, splines."
+
+[[school.quarter.course]]
+code = "MATH 118A"
+title = "Real Analysis"
+instructor = "Dr. Geunho Lim"
+description = "Real numbers, topology of metric spaces, numerical sequences, infinite series."
+
+[[school.quarter.course]]
+code = "MATHCS 121"
+title = "Probability Theory"
+instructor = "Dr. Alexander Shkolnik"
+description = "Random variables, probability measure."
+
+[[school.quarter.course]]
+code = "WRIT 107J"
+title = "Journalism Writing"
+instructor = "Dr. Paul Mena"
+
+[[school.quarter]]
+term = "Spring 2022"
+academic_year = "Freshman"
+
+[[school.quarter.course]]
+code = "INT 84AR"
+title = "Honors Seminar in Mathematics"
+instructor = "Dr. Dennis Labutin"
+
+[[school.quarter.course]]
+code = "MATH 6B"
+title = "Multivariable Calculus"
+instructor = "Dr. Wenchuan Tian"
+
+[[school.quarter.course]]
+code = "MATHCS 120FV"
+title = "Game Theory"
+instructor = "Dr. Karel Casteels"
+description = "Combinatorial game theory, zero-sum games, nim, Nash equilibrium."
+
+[[school.quarter.course]]
+code = "MATHCS 117"
+title = "Introduction to Real Analysis"
+instructor = "Dr. Dennis Labutin"
+description = "Limits, sequences and series, continuity."
+
+[[school.quarter]]
+term = "Winter 2022"
+academic_year = "Freshman"
+
+[[school.quarter.course]]
+code = "INT 84CN"
+title = "Honors Seminar in Afrofuturism"
+instructor = "Dr. Michelle Petty-Grue"
+
+[[school.quarter.course]]
+code = "MATH 4B"
+title = "Differential Equations"
+instructor = "Dr. Paul Atzberger"
+
+[[school.quarter.course]]
+code = "MATH 6A"
+title = "Multivariable Calculus"
+instructor = "Dr. Wenchuan Tian"
+
+[[school.quarter.course]]
+code = "MATHCS 101B"
+title = "Problem Solving II"
+instructor = "Dr. Karel Casteels"
+
+[[school.quarter]]
+term = "Fall 2021"
+academic_year = "Freshman"
+
+[[school.quarter.course]]
+code = "ARTHI 6F"
+title = "History of Architecture"
+instructor = "Dr. Richard Wittman"
+
+[[school.quarter.course]]
+code = "CLASS 40"
+title = "Greek Mythology"
+instructor = "Dr. Helen Morales"
+
+[[school.quarter.course]]
+code = "MATH 4A"
+title = "Linear Algebra"
+instructor = "Dr. Francesc Castella"

@@ -1,0 +1,145 @@
+name = "Daniel Naylor"
+
+[[contact]]
+label = "naylord@uci.edu"
+url = "mailto:naylord@uci.edu"
+
+[[contact]]
+label = "dtnaylor.com"
+url = "https://dtnaylor.com"
+
+[[contact]]
+label = "LinkedIn"
+url = "https://www.linkedin.com/in/daniel-t-naylor"
+
+[[section]]
+title = "Education"
+
+[[section.entry]]
+title = "Ph.D. in Statistics"
+organization = "University of California, Irvine"
+location = "Irvine, CA"
+dates = "2025–Present"
+note = "Relevant Coursework: Clinical Trials, Statistical Methods, Probability & Statistical Theory"
+
+[[section.entry]]
+title = "BSc in Mathematics, Minor in Statistical Science"
+organization = "University of California, Santa Barbara (College of Creative Studies)"
+location = "Santa Barbara, CA"
+dates = "2021–2025"
+note = "Honors: Highest Honors"
+
+[[section]]
+title = "Research Experience"
+
+[[section.entry]]
+title = "Summer Researcher"
+organization = "Department of Applied Probability & Statistics, UC Santa Barbara"
+location = "Santa Barbara, CA"
+dates = "2024"
+note = "Sponsored by CCS Summer Undergraduate Research Fellowship. Mentored by Dr. Alexander Franks."
+details = [
+  "Developed an original framework, motivated from causal inference, that characterizes NBA games as a population receiving treatment based on presence of players, in pursuance of making problem tractable and quantifying metrics.",
+  "Reduced runtime by 99% of deployment of over 500 random forest and doubly robust estimator models, trained on 30,000+ datapoints, via rewriting many implementations with matrix algebra and vectorized operations.",
+  "Procured several different metrics to compare against the standard RAPM, and found that our metrics are weakly correlated with RAPM.",
+]
+
+[[section.entry]]
+title = "Mentee"
+organization = "Department of Mathematics, UC Santa Barbara"
+location = "Santa Barbara, CA"
+dates = "2022–2023"
+note = "Sponsored by UCSB Directed Reading Program. Mentored by William Sheppard."
+details = [
+  "Analyzed behavior and convergence of Hopfield and Ising models.",
+  "Constructed a Python module containing a trainable Hopefield model, and deployed it onto several 25x25 black and white images to illustrate performance and analysis of models, drawing parallels to modern neural networks.",
+]
+
+[[section]]
+title = "Work Experience"
+
+[[section.entry]]
+title = "Reader"
+organization = "Department of Mathematics, UC Santa Barbara"
+location = "Santa Barbara, CA"
+dates = "2025"
+details = [
+  "Graded two upper-division mathematics courses in Optimization and Operations Research as a senior undergraduate.",
+  "Coordinated communication channels between professor and students by monitoring student messages and visualizing score data to streamline class operations and quantify learning efficacy.",
+  "Designed rubrics for both homework and exams to maximize constructive feedback and student learning.",
+]
+
+[[section.entry]]
+title = "Internal Vice President"
+organization = "Data Science UCSB"
+location = "Santa Barbara, CA"
+dates = "2024–2025"
+details = [
+  "Organized themes, judging criteria, office hours, and workshop material for club’s first hackathon, DataOrbit 2025, totaling approximately 200 attendees, resulting in 12 finalist presentations from groups of beginners.",
+  "Improved attendance by 100%, on average compared to the previous year, via spearheading enhancement of workshop material among technical officers. Personally hosted workshops on Regression, Statistical Modeling, and Bayesian Statistics.",
+  "Directed team of mentors for 61 project groups, totaling 288 members, via brief weekly meetings and quarterly milestones, ultimately resulting in 50% more attendance at our company-sponsored showcase compared to previous year.",
+]
+
+[[section.entry]]
+title = "Director of Technical Development"
+organization = "Data Science UCSB"
+location = "Santa Barbara, CA"
+dates = "2023–2024"
+details = [
+  "Improved participation by 60% in our company-sponsored project showcase via ameliorating system of project accountability and skill acquisition with a novel system of regular meetings and workshops.",
+  "Curated clear, digestible, and articulate workshops, resulting in 250% more attendees compared to similar workshops under different leadership. Held workshops in Python, NumPy, Data Preprocessing, and Basic Data Analysis",
+]
+
+[[section.entry]]
+title = "Mathematics Tutor"
+organization = "Campus Learning Assistance Services, UC Santa Barbara"
+location = "Santa Barbara, CA"
+dates = "2023–2025"
+details = [
+  "Guided discussion sections in linear algebra and multivariable calculus for struggling students by reviewing material and connecting to familiar concepts, raising grades by upwards of 15 points, i.e. a letter grade.",
+  "Communicated math topics to hundreds of students, via drop-in tutoring, across all lower division subjects by breaking down concepts into smaller explanations, guaranteeing a newfound understanding in aid of their learning.",
+]
+
+[[section]]
+title = "Poster Presentations"
+
+[[section.entry]]
+title = "The Cause in Basketball Skill"
+organization = "Research & Creative Activities Conference, UC Santa Barbara, California"
+dates = "2024"
+
+[[section.entry]]
+title = "Hopfield Models and Modern Implementations"
+organization = "Directed Reading Program, UC Santa Barbara, California"
+dates = "2023"
+
+[[section]]
+title = "Awards and Accolades"
+
+[[section.entry]]
+title = "Summer Undergraduate Research Fellowship"
+organization = "College of Creative Studies"
+dates = "2024"
+
+[[section.entry]]
+title = "Vigil Honor"
+dates = "2022"
+
+[[section.entry]]
+title = "Eagle Scout"
+dates = "2020"
+
+[[section]]
+title = "Skills"
+
+[[section.entry]]
+title = "Programming Languages"
+note = "Python, R, LaTeX, Stan, JavaScript"
+
+[[section.entry]]
+title = "Scientific Computing"
+note = "NumPy, SciPy, scikit-learn, PyMC, shinystan, PyTorch"
+
+[[section.entry]]
+title = "Data & Visualization"
+note = "pandas, matplotlib, seaborn, ggplot, dplyr, tidyverse"
